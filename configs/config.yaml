@@ -1,0 +1,24 @@
+# Configuration file for the NLP classification system
+
+model:
+  name: "sentence-transformers/all-MiniLM-L6-v2"
+  max_length: 512
+  
+pathway:
+  streaming: true
+  
+chunking:
+  chunk_size: 1000
+  overlap: 200
+  preserve_paragraphs: true
+  min_chunk_size: 100
+  
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.7
+  
+classification:
+  num_classes: 2
+  confidence_threshold: 0.8
+  contradiction_weight: 3.0
+  consistency_threshold: 0.3

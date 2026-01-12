@@ -1,0 +1,9 @@
+pathway
+transformers
+sentence-transformers
+torch
+pandas
+numpy
+scikit-learn
+pyyaml
+streamlit
